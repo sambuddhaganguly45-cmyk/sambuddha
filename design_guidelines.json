@@ -1,0 +1,92 @@
+{
+  "theme": "dark",
+  "archetype": "Archetype 2: The Performance Pro",
+  "colors": {
+    "primary": "#FFE600",
+    "background": "#050505",
+    "surface": "#121212",
+    "surface_secondary": "#1A1A1A",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A3A3A3",
+    "accent": "#FFE600",
+    "border": "#262626"
+  },
+  "typography": {
+    "rules": "Use ONLY Bebas Neue, Montserrat, and Sui Generis across the entire site.",
+    "headings": {
+      "family": "'Bebas Neue', sans-serif",
+      "h1": "text-6xl lg:text-[8vw] tracking-tighter leading-none font-normal uppercase",
+      "h2": "text-5xl lg:text-6xl tracking-tight leading-none uppercase",
+      "h3": "text-3xl sm:text-4xl tracking-tight leading-none uppercase"
+    },
+    "subheadings": {
+      "family": "'Sui Generis', sans-serif",
+      "style": "text-xl sm:text-2xl tracking-wide font-bold"
+    },
+    "body": {
+      "family": "'Montserrat', sans-serif",
+      "style": "text-base md:text-lg leading-relaxed font-medium"
+    },
+    "accent_labels": "font-['Sui_Generis'] uppercase tracking-[0.2em] text-xs sm:text-sm text-[#FFE600]"
+  },
+  "spacing_and_layout": {
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-20 md:py-32",
+    "gap": "gap-8 md:gap-12",
+    "card_padding": "p-6 sm:p-8 md:p-10"
+  },
+  "effects_and_surfaces": {
+    "text_glow": "text-shadow: 0 0 15px rgba(255,230,0,0.6);",
+    "outer_glow_class": "[text-shadow:0_0_15px_rgba(255,230,0,0.6)]",
+    "card_surface": "bg-[#121212] border border-[#262626] rounded-none overflow-hidden relative group",
+    "hover_card": "hover:-translate-y-2 hover:border-[#FFE600] hover:shadow-[0_8px_32px_rgba(255,230,0,0.15)] transition-all duration-500 ease-out",
+    "glass_header": "backdrop-blur-xl bg-[#050505]/90 border-b border-[#262626]"
+  },
+  "components": {
+    "buttons": {
+      "nav_primary": "text-white font-['Sui_Generis'] uppercase text-sm tracking-widest hover:text-[#FFE600] transition-colors duration-300",
+      "primary": "bg-[#FFE600] text-black font-['Sui_Generis'] uppercase font-bold px-8 py-4 rounded-none hover:bg-white hover:text-black transition-colors duration-300",
+      "whatsapp": "bg-[#FFE600] text-black font-['Montserrat'] font-bold px-6 py-4 flex items-center justify-center gap-2 hover:bg-white transition-all duration-300 w-full",
+      "admin_upload": "bg-[#262626] border border-[#FFE600] text-[#FFE600] px-6 py-2 hover:bg-[#FFE600] hover:text-black transition-colors font-['Sui_Generis'] uppercase text-sm"
+    },
+    "pricing_table": "bg-[#1A1A1A] border-t-4 border-[#FFE600] p-8 flex flex-col gap-6",
+    "stat_item": "flex flex-col items-center justify-center text-center space-y-2",
+    "trainer_image": "w-32 h-32 md:w-48 md:h-48 rounded-full object-cover grayscale hover:grayscale-0 hover:scale-110 transition-all duration-500 cursor-pointer"
+  },
+  "image_urls": {
+    "hero_flanking": [
+      "https://images.pexels.com/photos/30672399/pexels-photo-30672399.jpeg",
+      "https://images.pexels.com/photos/136404/pexels-photo-136404.jpeg"
+    ],
+    "about_gym": [
+      "https://images.unsplash.com/photo-1734630341082-0fec0e10126c"
+    ],
+    "owner_portrait": [
+      "https://images.pexels.com/photos/10960029/pexels-photo-10960029.jpeg"
+    ],
+    "trainers": [
+      "https://images.pexels.com/photos/3912944/pexels-photo-3912944.jpeg",
+      "https://images.unsplash.com/photo-1603503363848-6952525df449",
+      "https://images.unsplash.com/photo-1646072507419-9f836f8d3f67",
+      "https://images.unsplash.com/photo-1628935291759-bbaf33a66dc6"
+    ],
+    "gallery_placeholders": [
+      "https://images.unsplash.com/photo-1603665409265-bdc00027c217",
+      "https://images.unsplash.com/photo-1561570121-c8219daec12b",
+      "https://images.unsplash.com/photo-1561532325-7d5231a2dede"
+    ]
+  },
+  "specific_instructions": {
+    "global": "Strictly adhere to the black and bright yellow (#FFE600) theme. Ensure all elements have data-testid attributes for testing.",
+    "hero": "Center massive Bebas Neue typography with the custom outer text glow class. Flank the central text with two asymmetric images (one positioned slightly higher or larger than the other). Overlay images with bg-black/40 if text overlaps.",
+    "nav": "Sticky header (z-50) using the glass_header styles. Include bold, vibrant links (About, Classes, Membership, Gallery, Contact).",
+    "stats": "About section needs 4 numbers (1500+ Members, 25+ Years, 15+ Trainers, 2000 Sq Ft). Animate these counting up. The numbers MUST have the outer text glow `[text-shadow:0_0_15px_rgba(255,230,0,0.6)]` and use Bebas Neue.",
+    "classes": "Grid format. Each class card must trigger a smooth scale effect on hover (`hover_card` classes).",
+    "pricing": "Create 5+ pricing tables. Package prices and headings MUST use the text glow. Add a 'Book Now' WhatsApp button at the bottom of each table.",
+    "gallery": "Bento-style asymmetric grid for up to 20 images. Provide an admin-only area/button with yellow accents to 'upload' new images.",
+    "trainers_marquee": "Use a marquee (e.g., react-fast-marquee) for 15 trainer images. Images must be grayscale by default, turning color and scaling up on hover. Include a separate section for the Owner Profile with a large boxed image.",
+    "reviews": "Include a 5-star rating system visually. Form for user submission.",
+    "contact": "Display 4 phone numbers (with 'tel:' links), 1 email (mailto), and 4 branch locations (with Google Maps outbound links).",
+    "admin": "Admin login modal triggers an admin panel where they can edit the gallery and potentially reviews."
+  }
+}
